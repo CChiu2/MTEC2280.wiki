@@ -5,7 +5,7 @@ Week One Assignment
 
 ### I/O Worksheet
 
-####Item: Coffee Maker
+####Item 1: Coffee Maker
 
 **Input:** Press/Flip the switch
 
@@ -13,10 +13,34 @@ Week One Assignment
 
 **Feature:** The switch lights up and glows while it's on
 
-####Item: 
+####Item 2: Stereo
 
-**Input:**
+**Input:** Various button and knobs
 
-**Output:**
+**Output:** Some kind of audio
 
-**Feature:** 
+**Feature:** The light up displays
+
+####Item 3: Phone
+
+**Input:** Press on the screen
+
+**Output:** Open some kind of file or apps
+
+**Feature:** The apps usually provide some kind of feature such as internet services
+
+####Item 4: Digital Watches/Clock
+
+**Input:** Buttons or dials to change 
+
+**Output:** The hands/watch on the clock/watch move
+
+**Feature:** The number or time will change 
+
+####Item 5: Laptop 
+
+**Input:**  Electricity from the power cord and the on button
+
+**Output:** The laptop turns on
+
+**Feature:** The on button lights up
