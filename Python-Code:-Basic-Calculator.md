@@ -1,1 +1,1 @@
-[https://github.com/CChiu2/MTEC2280/blob/master/Calc.py](Python Code for Calculator)
+https://github.com/CChiu2/MTEC2280/blob/master/Calc.py
